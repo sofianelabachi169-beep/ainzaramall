@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مول عين زارة</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Tahoma", sans-serif;
+      background-color: #fafafa;
+      color: #333;
+    }
+    header {
+      background: #fff;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #444;
+      font-weight: bold;
+    }
+    header nav a:hover {
+      color: #b22222;
+    }
+    .hero {
+      background: url("https://images.unsplash.com/photo-1564845309-ec0a7a2d7b7a") center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    .hero h1 { font-size: 40px; margin-bottom: 15px; }
+    .btn {
+      background: #b22222;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      margin: 5px;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 { text-align: center; margin-bottom: 40px; color: #b22222; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    input, textarea {
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+    }
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h3>مول عين زارة</h3>
+    <nav>
+      <a href="#shops">المحلات</a>
+      <a href="#restaurants">المطاعم والكافيهات</a>
+      <a href="#leasing">إيجار المحلات</a>
+      <a href="#ads">المساحات الإعلانية</a>
+      <a href="#offers">العروض</a>
+      <a href="#events">الفعاليات</a>
+      <a href="#blog">الأخبار</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>مرحباً بكم في مول عين زارة</h1>
+    <p>وجهتكم المثالية للتسوق، الترفيه والمطاعم في طرابلس</p>
+    <button class="btn">اكتشف المحلات</button>
+    <button class="btn">شاهد العروض</button>
+  </section>
+
+  <!-- Shops Section -->
+  <section id="shops">
+    <h2>المحلات</h2>
+    <div class="grid">
+      <div class="card">🛍 أزياء وإكسسوارات</div>
+      <div class="card">📱 إلكترونيات</div>
+      <div class="card">💄 تجميل وعطور</div>
+    </div>
+  </section>
+
+  <!-- Restaurants Section -->
+  <section id="restaurants">
+    <h2>المطاعم والكافيهات</h2>
+    <div class="grid">
+      <div class="card">🍔 مطاعم متنوعة</div>
+      <div class="card">☕ كافيهات عصرية</div>
+    </div>
+  </section>
+
+  <!-- Leasing Section -->
+  <section id="leasing">
+    <h2>إيجار المحلات</h2>
+    <p style="text-align:center;">انضم إلى أكثر من 100 علامة تجارية في مول عين زارة. قدّم طلبك الآن!</p>
+    <form>
+      <input type="text" placeholder="الاسم التجاري" required>
+      <input type="text" placeholder="نوع النشاط" required>
+      <input type="tel" placeholder="رقم الهاتف" required>
+      <input type="email" placeholder="البريد الإلكتروني" required>
+      <textarea placeholder="رسالتك"></textarea>
+      <button class="btn" type="submit">إرسال الطلب</button>
+    </form>
+  </section>
+
+  <!-- Ads Section -->
+  <section id="ads">
+    <h2>المساحات الإعلانية</h2>
+    <p style="text-align:center;">أعلن داخل المول للوصول إلى آلاف الزوار يومياً.</p>
+    <form>
+      <input type="text" placeholder="اسم الشركة" required>
+      <input type="text" placeholder="نوع الإعلان (بانر/شاشة/ستاند)" required>
+      <input type="text" placeholder="المدة المتوقعة" required>
+      <input type="number" placeholder="الميزانية" required>
+      <textarea placeholder="تفاصيل إضافية"></textarea>
+      <button class="btn" type="submit">إرسال الطلب</button>
+    </form>
+  </section>
+
+  <!-- Offers Section -->
+  <section id="offers">
+    <h2>العروض الخاصة</h2>
+    <div class="grid">
+      <div class="card">خصم 50% على الأزياء</div>
+      <div class="card">وجبة عائلية بسعر مميز</div>
+    </div>
+  </section>
+
+  <!-- Events Section -->
+  <section id="events">
+    <h2>الفعاليات</h2>
+    <p style="text-align:center;">فعاليات ترفيهية وثقافية مميزة على مدار السنة</p>
+  </section>
+
+  <!-- Blog Section -->
+  <section id="blog">
+    <h2>الأخبار والمدونة</h2>
+    <div class="grid">
+      <div class="card">📰 خبر 1</div>
+      <div class="card">📰 خبر 2</div>
+      <div class="card">📰 خبر 3</div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>تواصل معنا</h2>
+    <div style="display:grid; grid-template-columns: 1fr 1fr; gap:20px;">
+      <div>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!..." width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+      <form>
+        <input type="text" placeholder="الاسم" required>
+        <input type="email" placeholder="البريد الإلكتروني" required>
+        <textarea placeholder="رسالتك"></textarea>
+        <button class="btn" type="submit">إرسال</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 مول عين زارة - جميع الحقوق محفوظة</p>
+  </footer>
+
+</body>
+</html>
