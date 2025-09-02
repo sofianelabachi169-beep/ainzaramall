@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>سفيان للمحاسبة - نظام المحاسبة العربي</title>
+    <meta name="description" content="نظام نقاط بيع عربي شامل ومجاني - سفيان للمحاسبة" />
+    <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+    <div id="auth-screen" class="auth-screen hidden">
+        <div class="auth-card neu-surface">
+            <h1>تسجيل الدخول</h1>
+            <label>اسم المستخدم</label>
+            <input id="login-username" type="text" placeholder="أدخل اسم المستخدم" />
+            <label>كلمة المرور</label>
+            <input id="login-password" type="password" placeholder="أدخل كلمة المرور" />
+            <div class="auth-actions">
+                <button id="login-btn" class="btn primary">دخول</button>
+                <button id="init-admin-btn" class="btn">تهيئة مدير</button>
+            </div>
+            <p class="muted">تلميح: عند أول تشغيل اضغط "تهيئة مدير" لإنشاء حساب مدير.</p>
+        </div>
+    </div>
+
+    <div id="app" class="app hidden">
+        <aside class="sidebar neu-surface">
+            <div class="brand">
+                <div class="logo">ص</div>
+                <div class="brand-text">
+                    <strong>سفيان للمحاسبة</strong>
+                    <small>نظام المحاسبة العربي</small>
+                </div>
+            </div>
+            <nav class="nav">
+                <button data-route="dashboard" class="nav-item active">لوحة التحكم</button>
+                <button data-route="sales" class="nav-item">المبيعات</button>
+                <button data-route="products" class="nav-item">المنتجات</button>
+                <button data-route="customers" class="nav-item">العملاء</button>
+                <button data-route="suppliers" class="nav-item">الموردون</button>
+                <button data-route="purchases" class="nav-item">المشتريات</button>
+                <button data-route="salaries" class="nav-item">الرواتب</button>
+                <button data-route="projects" class="nav-item">المشاريع</button>
+                <button data-route="reports" class="nav-item">التقارير</button>
+                <button data-route="settings" class="nav-item">الإعدادات</button>
+            </nav>
+            <div class="sidebar-footer">
+                <button id="backup-btn" class="btn small">نسخ احتياطي</button>
+                <label class="file-input small">
+                    استعادة
+                    <input id="restore-input" type="file" accept="application/json" />
+                </label>
+                <button id="logout-btn" class="btn small danger">تسجيل الخروج</button>
+            </div>
+        </aside>
+        <main class="content">
+            <header class="topbar neu-surface">
+                <div class="left-actions">
+                    <button id="theme-toggle" class="btn">الوضع الداكن</button>
+                </div>
+                <div class="right-info">
+                    <span id="current-user">المستخدم: -</span>
+                    <span id="current-date"></span>
+                </div>
+            </header>
+
+            <section id="view-container" class="view-container">
+                <!-- يتم حقن الشاشات ديناميكياً -->
+            </section>
+        </main>
+    </div>
+
+    <div id="toast" class="toast hidden"></div>
+
+    <script src="./database.js"></script>
+    <script src="./dashboard.js"></script>
+    <script src="./products.js"></script>
+    <script src="./sales.js"></script>
+    <script src="./customers.js"></script>
+    <script src="./suppliers.js"></script>
+    <script src="./purchases.js"></script>
+    <script src="./salaries.js"></script>
+    <script src="./projects.js"></script>
+    <script src="./reports.js"></script>
+    <script src="./app.js"></script>
+    <script src="./main.js"></script>
+    
+    <!-- تلميح Electron: يمكن تحميل هذه الصفحة داخل Electron مستقبلاً -->
+    
+    </body>
+    </html>
+
